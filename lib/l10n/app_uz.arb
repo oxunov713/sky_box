@@ -1,0 +1,290 @@
+{
+  "@@locale": "uz",
+  "appTitle": "SkyBox",
+  "homePage": "Bosh sahifa",
+  "emptyLockers": "Bo'sh javonlar",
+  "myLockers": "Mening javonlarim",
+  "premiumLockers": "Premium",
+  "orders": "Buyurtmalar",
+  "help": "Yordam",
+  "support": "Murojaat",
+  "language": "Til",
+  "uzbek": "O'zbek",
+  "russian": "Rus",
+  "english": "Ingliz",
+  "sendMessagePageTitle": "Savol yuborish",
+  "lockerTitle": "Javonz {lockerNumber}",
+  "headerTitle": "Bizga savol yuboring",
+  "headerSubtitle": "Barcha savollaringizga diqqat bilan qaraymiz",
+  "anonymousToggleTitle": "Anonim yuborish",
+  "anonymousToggleSubtitle": "Kimligingiz maxfiy qoladi",
+  "identifiedToggleTitle": "Ma'lumotlar bilan",
+  "identifiedToggleSubtitle": "Siz bilan bog'lanamiz",
+  "nameFieldLabel": "Ism familiya",
+  "nameFieldHint": "To'liq ismingiz",
+  "nameFieldError": "Ism familiya kiritilishi shart",
+  "emailFieldLabel": "Email",
+  "emailFieldHint": "example@gmail.com",
+  "emailFieldErrorRequired": "Email kiritilishi shart",
+  "emailFieldErrorInvalid": "Noto'g'ri email format",
+  "phoneFieldLabel": "Telefon (ixtiyoriy)",
+  "phoneFieldHint": "+998 90 123-45-67",
+  "messageFieldLabel": "Xabaringiz",
+  "messageFieldHint": "Savolingizni bu yerga yozing...",
+  "messageFieldErrorRequired": "Xabar kiritilishi shart",
+  "messageFieldErrorMinLength": "Xabar kamida 10 ta belgidan iborat bo'lishi kerak",
+  "anonymousInfo": "Xabaringiz anonim yuboriladi. Kimligingiz maxfiy saqlanadi.",
+  "identifiedInfo": "Ma'lumotlaringiz xavfsiz saqlanadi. Sizga javob beramiz.",
+  "sendButton": "Yuborish",
+  "successTitle": "Muvaffaqiyatli!",
+  "successMessage": "Xabaringiz yuborildi. Tez orada javob beramiz!",
+  "okButton": "Yaxshi",
+  "errorSnackbar": "Xatolik: {error}",
+  "premiumLockersPageTitle": "Premium Lockerlars",
+  "searchHint": "Premium locker qidirish...",
+  "retryButton": "Qayta urinish",
+  "noPremiumLockers": "Premium locker topilmadi",
+  "searchEmpty": "\"{query}\" bo'yicha topilmadi",
+  "showAllPremium": "Barcha premium lockerlarni ko'rsatish",
+  "sortByNumber": "Raqam bo'yicha",
+  "sortByStatus": "Holat bo'yicha",
+  "sortBySize": "O'lcham bo'yicha",
+  "sortLabel": "Saralash",
+  "ordersPageTitle": "Buyurtmalar",
+  "newOrder": "Yangi buyurtma",
+  "newOrderShort": "Yangi",
+  "noOrders": "Hozircha buyurtmalar yo'q",
+  "createFirstOrder": "Birinchi buyurtmangizni yarating",
+  "region": "Viloyat",
+  "number": "Raqam",
+  "participant": "Ishtirokchi",
+  "offer": "Taklif",
+  "remainingTime": "Qolgan vaqt",
+  "status": "Holat",
+  "createOrder": "Yangi buyurtma",
+  "plateNumber": "Raqam (A000AA)",
+  "offerAmount": "Taklif summasi (so'm)",
+  "offerHint": "Masalan: 600000",
+  "fullName": "Ism familiya",
+  "fullNameHint": "To'liq ismingizni kiriting",
+  "phone": "Telefon raqami",
+  "phoneHint": "+998 90 123-45-67",
+  "telegram": "Telegram username",
+  "telegramHint": "@username",
+  "checking": "Tekshirilmoqda...",
+  "lockerReserved": "Ushbu javon allaqachon band qilingan!",
+  "minPrice": "Minimal narx: {price}",
+  "cancel": "Bekor qilish",
+  "create": "Yaratish",
+  "lockerBusy": "Javon band",
+  "orderCreated": "Buyurtma muvaffaqiyatli yaratildi!",
+  "statusPending": "Kutilmoqda",
+  "statusConfirmed": "Tasdiqlandi",
+  "statusExpired": "Muddati tugagan",
+  "statusRejected": "Rad etildi",
+  "requiredField": "{field} kiritilishi shart",
+  "invalidAmount": "Noto'g'ri summa",
+  "amountTooLow": "Summa {minPrice} dan yuqori bo'lishi kerak",
+  "invalidPhone": "To'liq telefon raqamini kiriting",
+  "selectRegion": "Viloyat tanlanishi shart",
+  "lockerPageTitle": "Javon",
+  "noFiles": "Hozircha fayllar yo'q",
+  "uploadFirstFile": "Birinchi faylingizni yuklang",
+  "uploadFile": "Fayl yuklash",
+  "uploading": "Yuklanmoqda...",
+  "opening": "Ochilmoqda...",
+  "filesUploading": "Fayllar yuklanmoqda...",
+  "filesUploaded": "{count} ta fayl yuklandi",
+  "error": "Xatolik: {error}",
+  "fileNotFound": "Fayl yo'li topilmadi",
+  "noFilesInCategory": "Bu turkumda fayl yo'q",
+  "allFiles": "Barchasi",
+  "images": "Rasmlar",
+  "documents": "Hujjatlar",
+  "videos": "Videolar",
+  "presentations": "Taqdimotlar",
+  "others": "Boshqalar",
+  "gridView": "Grid",
+  "listView": "List",
+  "uploadProgress": "{percent}%",
+  "fileCount": "{current}/{total}",
+  "storageUsed": "Xotira",
+  "upgradeStorage": "Xotirani kengaytirish",
+  "chat": "Chat",
+  "statusAvailable": "Bo'sh",
+  "statusOccupied": "Band",
+  "premiumBadge": "PREMIUM",
+  "lockerLabel": "javon",
+  "buyButton": "Sotib olish",
+  "enterButton": "Kirish",
+  "currencySuffix": "so'm",
+  "priceCompact": "{price}k",
+  "landingHeroBadge": "PREMIUM XAVFSIZLIK",
+  "@landingHeroBadge": {
+    "description": "Hero section badge text"
+  },
+  "landingHeroTitle": "Shaxsiy Raqamli\nKutubxonangiz",
+  "@landingHeroTitle": {
+    "description": "Main hero title"
+  },
+  "landingHeroDescription": "SkyBox — shaxsiy bulutli xotira tizimi. Hech qanday email, telefon raqami yoki OTP tasdiqlashlarsiz — dunyoning istalgan nuqtasidan yagona parol orqali kirishingiz mumkin. Fayllaringiz esa AES-256 darajasidagi shifrlash bilan himoyalangan.",
+  "@landingHeroDescription": {
+    "description": "Hero section description"
+  },
+  "landingFeaturesTitle": "Nima Taklif Qilamiz?",
+  "@landingFeaturesTitle": {
+    "description": "Features section title"
+  },
+  "landingFeaturesSubtitle": "SkyBox bilan fayllaringizni xavfsiz saqlang va istalgan joydan kirish imkoniyatiga ega boʻling",
+  "@landingFeaturesSubtitle": {
+    "description": "Features section subtitle"
+  },
+  "landingFeature1Title": "Maxfiy Parol Himoyasi",
+  "@landingFeature1Title": {
+    "description": "Feature 1 title"
+  },
+  "landingFeature1Description": "Har bir javon uchun shaxsiy parol. Faqat siz va siz ishongan odamlar kirishi mumkin.",
+  "@landingFeature1Description": {
+    "description": "Feature 1 description"
+  },
+  "landingFeature2Title": "Barcha Qurilmalar",
+  "@landingFeature2Title": {
+    "description": "Feature 2 title"
+  },
+  "landingFeature2Description": "Telefon, kompyuter, planshet - barcha qurilmalardan kirish imkoniyati. Brauzer yoki ilova orqali.",
+  "@landingFeature2Description": {
+    "description": "Feature 2 description"
+  },
+  "landingFeature3Title": "Xavfsiz Bulutli Saqlash",
+  "@landingFeature3Title": {
+    "description": "Feature 3 title"
+  },
+  "landingFeature3Description": "Fayllaringiz xavfsiz bulut serverlarida saqlanadi. Hech qachon yoʻqolmaydi va doim mavjud.",
+  "@landingFeature3Description": {
+    "description": "Feature 3 description"
+  },
+  "landingFeature4Title": "Bir Soniyada Kirish",
+  "@landingFeature4Title": {
+    "description": "Feature 4 title"
+  },
+  "landingFeature4Description": "Javon raqami va parol bilan bir soniyada kirishingiz mumkin. Murakkab tizimlar kerak emas.",
+  "@landingFeature4Description": {
+    "description": "Feature 4 description"
+  },
+  "landingFeature5Title": "Turli Xotira Hajmlari",
+  "@landingFeature5Title": {
+    "description": "Feature 5 title"
+  },
+  "landingFeature5Description": "2GB dan 1TB gacha turli xotira hajmlarini tanlash imkoniyati. Oʻz ehtiyojingizga moslang.",
+  "@landingFeature5Description": {
+    "description": "Feature 5 description"
+  },
+  "landingFeature6Title": "Premium Raqamlar",
+  "@landingFeature6Title": {
+    "description": "Feature 6 title"
+  },
+  "landingFeature6Description": "Maxsus va yaxshi koʻrinadigan raqamli javonlar. Doʻstlaringizga taqdim eting.",
+  "@landingFeature6Description": {
+    "description": "Feature 6 description"
+  },
+  "landingHowItWorksTitle": "Qanday Ishlatiladi?",
+  "@landingHowItWorksTitle": {
+    "description": "How it works section title"
+  },
+  "landingHowItWorksSubtitle": "4 ta oddiy qadamda SkyBox dan foydalanishni boshlang",
+  "@landingHowItWorksSubtitle": {
+    "description": "How it works section subtitle"
+  },
+  "landingStep1Title": "Javon Tanlang",
+  "@landingStep1Title": {
+    "description": "Step 1 title"
+  },
+  "landingStep1Description": "Mavjud boʻsh javonlardan oʻzingizga yoqqan raqamni tanlang",
+  "@landingStep1Description": {
+    "description": "Step 1 description"
+  },
+  "landingStep2Title": "Roʻyxatdan Oʻting",
+  "@landingStep2Title": {
+    "description": "Step 2 title"
+  },
+  "landingStep2Description": "Ism, telefon raqam va xavfsiz parol bilan roʻyxatdan oʻting",
+  "@landingStep2Description": {
+    "description": "Step 2 description"
+  },
+  "landingStep3Title": "Fayllaringizni Yuklang",
+  "@landingStep3Title": {
+    "description": "Step 3 title"
+  },
+  "landingStep3Description": "Javoningizga rasmlar, hujjatlar va boshqa fayllaringizni yuklang",
+  "@landingStep3Description": {
+    "description": "Step 3 description"
+  },
+  "landingStep4Title": "Har Qayerdan Kirish",
+  "@landingStep4Title": {
+    "description": "Step 4 title"
+  },
+  "landingStep4Description": "Javon raqami va parolingiz bilan istalgan qurilmadan kirish",
+  "@landingStep4Description": {
+    "description": "Step 4 description"
+  },
+  "landingCtaTitle": "Tayyormisiz?",
+  "@landingCtaTitle": {
+    "description": "CTA section title"
+  },
+  "landingCtaDescription": "Hoziroq oʻz javoningizni oling va fayllaringizni xavfsiz saqlashni boshlang",
+  "@landingCtaDescription": {
+    "description": "CTA section description"
+  },
+  "landingCtaButton": "SkyBox ni Boshlash",
+  "@landingCtaButton": {
+    "description": "CTA button text"
+  },
+  "landingFooterTagline": "Shaxsiy raqamli box tizimi",
+  "@landingFooterTagline": {
+    "description": "Footer tagline"
+  },
+  "landingFooterCopyright": "© 2025 SkyBox. Barcha huquqlar himoyalangan.",
+  "@landingFooterCopyright": {
+    "description": "Footer copyright text"
+  },
+  "landingIntegrationTelegramDesc": "Barcha guruh va shaxsiy chatlaringizdagi medialarni ko'ring",
+  "@landingIntegrationTelegramDesc": {
+    "description": "Telegram integration description"
+  },
+  "landingIntegrationInstagramDesc": "Post, story va reels videolaringizni bir joyda saqlang",
+  "@landingIntegrationInstagramDesc": {
+    "description": "Instagram integration description"
+  },
+  "landingIntegrationGmailDesc": "Email ilovalaringizdagi rasmlar va fayllarni oson topib oling",
+  "@landingIntegrationGmailDesc": {
+    "description": "Gmail integration description"
+  },
+  "landingIntegrationICloudDesc": "Apple qurilmalaringizdagi barcha fotosuratlaringiz",
+  "@landingIntegrationICloudDesc": {
+    "description": "iCloud integration description"
+  },
+  "landingIntegrationNotionDesc": "Notion sahifalaringizdagi media va fayllarni sinxronlang",
+  "@landingIntegrationNotionDesc": {
+    "description": "Notion integration description"
+  },
+  "landingIntegrationGoogleDriveDesc": "Google Drive'dagi barcha fayllaringizni SkyBox bilan sinxronlang",
+  "@landingIntegrationGoogleDriveDesc": {
+    "description": "Google Drive integration description"
+  },
+  "landingIntegrationDropboxDesc": "Dropbox fayllaringizni SkyBox'ga avtomatik yuklang",
+  "@landingIntegrationDropboxDesc": {
+    "description": "Dropbox integration description"
+  },
+  "landingIntegrationWhatsAppDesc": "WhatsApp chatlaridagi rasmlar, videolar va hujjatlarni saqlang",
+  "@landingIntegrationWhatsAppDesc": {
+    "description": "WhatsApp integration description"
+  },
+  "landingIntegrationOneDriveDesc": "Microsoft 365 va OneDrive'dagi fayllaringizni boshqaring",
+  "@landingIntegrationOneDriveDesc": {
+    "description": "OneDrive integration description"
+  },
+  "landingIntegrationSlackDesc": "Slack kanallaridagi fayllar va media kontentni eksport qiling",
+  "@landingIntegrationSlackDesc": {
+    "description": "Slack integration description"
+  }
+}

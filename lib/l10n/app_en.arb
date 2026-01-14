@@ -1,0 +1,290 @@
+{
+  "@@locale": "en",
+  "appTitle": "SkyBox",
+  "homePage": "Home",
+  "emptyLockers": "Empty Lockers",
+  "myLockers": "My Lockers",
+  "premiumLockers": "Premium",
+  "orders": "Orders",
+  "help": "Help",
+  "support": "Support",
+  "language": "Language",
+  "uzbek": "Uzbek",
+  "russian": "Russian",
+  "english": "English",
+  "sendMessagePageTitle": "Send Question",
+  "lockerTitle": "Locker {lockerNumber}",
+  "headerTitle": "Send us a question",
+  "headerSubtitle": "We will carefully review all your questions",
+  "anonymousToggleTitle": "Send anonymously",
+  "anonymousToggleSubtitle": "Your identity will remain confidential",
+  "identifiedToggleTitle": "With information",
+  "identifiedToggleSubtitle": "We will contact you",
+  "nameFieldLabel": "Full name",
+  "nameFieldHint": "Your full name",
+  "nameFieldError": "Full name is required",
+  "emailFieldLabel": "Email",
+  "emailFieldHint": "example@gmail.com",
+  "emailFieldErrorRequired": "Email is required",
+  "emailFieldErrorInvalid": "Invalid email format",
+  "phoneFieldLabel": "Phone (optional)",
+  "phoneFieldHint": "+998 90 123-45-67",
+  "messageFieldLabel": "Your message",
+  "messageFieldHint": "Write your question here...",
+  "messageFieldErrorRequired": "Message is required",
+  "messageFieldErrorMinLength": "Message must be at least 10 characters long",
+  "anonymousInfo": "Your message will be sent anonymously. Your identity will remain confidential.",
+  "identifiedInfo": "Your information is securely stored. We will respond to you.",
+  "sendButton": "Send",
+  "successTitle": "Success!",
+  "successMessage": "Your message has been sent. We will respond soon!",
+  "okButton": "OK",
+  "errorSnackbar": "Error: {error}",
+  "premiumLockersPageTitle": "Premium Lockers",
+  "searchHint": "Search premium locker...",
+  "retryButton": "Try Again",
+  "noPremiumLockers": "No premium lockers found",
+  "searchEmpty": "No results for \"{query}\"",
+  "showAllPremium": "Show all premium lockers",
+  "sortByNumber": "By Number",
+  "sortByStatus": "By Status",
+  "sortBySize": "By Size",
+  "sortLabel": "Sort",
+  "ordersPageTitle": "Orders",
+  "newOrder": "New Order",
+  "newOrderShort": "New",
+  "noOrders": "No orders yet",
+  "createFirstOrder": "Create your first order",
+  "region": "Region",
+  "number": "Number",
+  "participant": "Participant",
+  "offer": "Offer",
+  "remainingTime": "Remaining Time",
+  "status": "Status",
+  "createOrder": "New Order",
+  "plateNumber": "Number (A000AA)",
+  "offerAmount": "Offer Amount (UZS)",
+  "offerHint": "Example: 600000",
+  "fullName": "Full Name",
+  "fullNameHint": "Enter your full name",
+  "phone": "Phone Number",
+  "phoneHint": "+998 90 123-45-67",
+  "telegram": "Telegram Username",
+  "telegramHint": "@username",
+  "checking": "Checking...",
+  "lockerReserved": "This locker is already reserved!",
+  "minPrice": "Minimum price: {price}",
+  "cancel": "Cancel",
+  "create": "Create",
+  "lockerBusy": "Locker Busy",
+  "orderCreated": "Order created successfully!",
+  "statusPending": "Pending",
+  "statusConfirmed": "Confirmed",
+  "statusExpired": "Expired",
+  "statusRejected": "Rejected",
+  "requiredField": "{field} is required",
+  "invalidAmount": "Invalid amount",
+  "amountTooLow": "Amount must be higher than {minPrice}",
+  "invalidPhone": "Please enter full phone number",
+  "selectRegion": "Region must be selected",
+  "lockerPageTitle": "Locker",
+  "noFiles": "No files yet",
+  "uploadFirstFile": "Upload your first file",
+  "uploadFile": "Upload File",
+  "uploading": "Uploading...",
+  "opening": "Opening...",
+  "filesUploading": "Files uploading...",
+  "filesUploaded": "{count} files uploaded",
+  "error": "Error: {error}",
+  "fileNotFound": "File path not found",
+  "noFilesInCategory": "No files in this category",
+  "allFiles": "All",
+  "images": "Images",
+  "documents": "Documents",
+  "videos": "Videos",
+  "presentations": "Presentations",
+  "others": "Others",
+  "gridView": "Grid",
+  "listView": "List",
+  "uploadProgress": "{percent}%",
+  "fileCount": "{current}/{total}",
+  "storageUsed": "Storage",
+  "upgradeStorage": "Upgrade Storage",
+  "chat": "Chat",
+  "statusAvailable": "Available",
+  "statusOccupied": "Occupied",
+  "premiumBadge": "PREMIUM",
+  "lockerLabel": "locker",
+  "buyButton": "Buy",
+  "enterButton": "Enter",
+  "currencySuffix": "UZS",
+  "priceCompact": "{price}k",
+  "landingHeroBadge": "PREMIUM SECURITY",
+  "@landingHeroBadge": {
+    "description": "Hero section badge text"
+  },
+  "landingHeroTitle": "Your Personal\nDigital Library",
+  "@landingHeroTitle": {
+    "description": "Main hero title"
+  },
+  "landingHeroDescription": "SkyBox is a personal cloud storage system. No email, phone number, or OTP verification required — access from anywhere in the world with a single password. Your files are protected with AES-256 level encryption.",
+  "@landingHeroDescription": {
+    "description": "Hero section description"
+  },
+  "landingFeaturesTitle": "What Do We Offer?",
+  "@landingFeaturesTitle": {
+    "description": "Features section title"
+  },
+  "landingFeaturesSubtitle": "Securely store your files with SkyBox and access them from anywhere",
+  "@landingFeaturesSubtitle": {
+    "description": "Features section subtitle"
+  },
+  "landingFeature1Title": "Private Password Protection",
+  "@landingFeature1Title": {
+    "description": "Feature 1 title"
+  },
+  "landingFeature1Description": "Personal password for each locker. Only you and people you trust can access.",
+  "@landingFeature1Description": {
+    "description": "Feature 1 description"
+  },
+  "landingFeature2Title": "All Devices",
+  "@landingFeature2Title": {
+    "description": "Feature 2 title"
+  },
+  "landingFeature2Description": "Access from phone, computer, tablet - all devices. Via browser or app.",
+  "@landingFeature2Description": {
+    "description": "Feature 2 description"
+  },
+  "landingFeature3Title": "Secure Cloud Storage",
+  "@landingFeature3Title": {
+    "description": "Feature 3 title"
+  },
+  "landingFeature3Description": "Your files are stored securely on cloud servers. Never lost and always available.",
+  "@landingFeature3Description": {
+    "description": "Feature 3 description"
+  },
+  "landingFeature4Title": "Instant Access",
+  "@landingFeature4Title": {
+    "description": "Feature 4 title"
+  },
+  "landingFeature4Description": "Access in seconds with locker number and password. No complex systems needed.",
+  "@landingFeature4Description": {
+    "description": "Feature 4 description"
+  },
+  "landingFeature5Title": "Various Storage Sizes",
+  "@landingFeature5Title": {
+    "description": "Feature 5 title"
+  },
+  "landingFeature5Description": "Choose from 2GB to 1TB storage options. Customize to your needs.",
+  "@landingFeature5Description": {
+    "description": "Feature 5 description"
+  },
+  "landingFeature6Title": "Premium Numbers",
+  "@landingFeature6Title": {
+    "description": "Feature 6 title"
+  },
+  "landingFeature6Description": "Special and memorable number lockers. Gift them to your friends.",
+  "@landingFeature6Description": {
+    "description": "Feature 6 description"
+  },
+  "landingHowItWorksTitle": "How Does It Work?",
+  "@landingHowItWorksTitle": {
+    "description": "How it works section title"
+  },
+  "landingHowItWorksSubtitle": "Start using SkyBox in 4 simple steps",
+  "@landingHowItWorksSubtitle": {
+    "description": "How it works section subtitle"
+  },
+  "landingStep1Title": "Choose a Locker",
+  "@landingStep1Title": {
+    "description": "Step 1 title"
+  },
+  "landingStep1Description": "Select your preferred number from available empty lockers",
+  "@landingStep1Description": {
+    "description": "Step 1 description"
+  },
+  "landingStep2Title": "Sign Up",
+  "@landingStep2Title": {
+    "description": "Step 2 title"
+  },
+  "landingStep2Description": "Register with name, phone number and secure password",
+  "@landingStep2Description": {
+    "description": "Step 2 description"
+  },
+  "landingStep3Title": "Upload Your Files",
+  "@landingStep3Title": {
+    "description": "Step 3 title"
+  },
+  "landingStep3Description": "Upload photos, documents and other files to your locker",
+  "@landingStep3Description": {
+    "description": "Step 3 description"
+  },
+  "landingStep4Title": "Access From Anywhere",
+  "@landingStep4Title": {
+    "description": "Step 4 title"
+  },
+  "landingStep4Description": "Access from any device with your locker number and password",
+  "@landingStep4Description": {
+    "description": "Step 4 description"
+  },
+  "landingCtaTitle": "Ready to Start?",
+  "@landingCtaTitle": {
+    "description": "CTA section title"
+  },
+  "landingCtaDescription": "Get your locker now and start storing your files securely",
+  "@landingCtaDescription": {
+    "description": "CTA section description"
+  },
+  "landingCtaButton": "Get Started with SkyBox",
+  "@landingCtaButton": {
+    "description": "CTA button text"
+  },
+  "landingFooterTagline": "Personal digital box system",
+  "@landingFooterTagline": {
+    "description": "Footer tagline"
+  },
+  "landingFooterCopyright": "© 2025 SkyBox. All rights reserved.",
+  "@landingFooterCopyright": {
+    "description": "Footer copyright text"
+  },
+  "landingIntegrationTelegramDesc": "View media from all your group and personal chats",
+  "@landingIntegrationTelegramDesc": {
+    "description": "Telegram integration description"
+  },
+  "landingIntegrationInstagramDesc": "Store your posts, stories and reels videos in one place",
+  "@landingIntegrationInstagramDesc": {
+    "description": "Instagram integration description"
+  },
+  "landingIntegrationGmailDesc": "Easily find photos and files from your email apps",
+  "@landingIntegrationGmailDesc": {
+    "description": "Gmail integration description"
+  },
+  "landingIntegrationICloudDesc": "All your photos from Apple devices",
+  "@landingIntegrationICloudDesc": {
+    "description": "iCloud integration description"
+  },
+  "landingIntegrationNotionDesc": "Sync media and files from your Notion pages",
+  "@landingIntegrationNotionDesc": {
+    "description": "Notion integration description"
+  },
+  "landingIntegrationGoogleDriveDesc": "Sync all your Google Drive files with SkyBox",
+  "@landingIntegrationGoogleDriveDesc": {
+    "description": "Google Drive integration description"
+  },
+  "landingIntegrationDropboxDesc": "Automatically upload your Dropbox files to SkyBox",
+  "@landingIntegrationDropboxDesc": {
+    "description": "Dropbox integration description"
+  },
+  "landingIntegrationWhatsAppDesc": "Save photos, videos and documents from WhatsApp chats",
+  "@landingIntegrationWhatsAppDesc": {
+    "description": "WhatsApp integration description"
+  },
+  "landingIntegrationOneDriveDesc": "Manage your files from Microsoft 365 and OneDrive",
+  "@landingIntegrationOneDriveDesc": {
+    "description": "OneDrive integration description"
+  },
+  "landingIntegrationSlackDesc": "Export files and media content from Slack channels",
+  "@landingIntegrationSlackDesc": {
+    "description": "Slack integration description"
+  }
+}

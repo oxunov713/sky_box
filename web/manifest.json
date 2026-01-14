@@ -1,0 +1,39 @@
+{
+    "name": "SkyBox - Onlayn Cloud Saqlash Xizmati",
+    "short_name": "SkyBox",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0A0A0A",
+    "theme_color": "#0A84FF",
+    "description": "SkyBox — xavfsiz, tez va qulay bulutli saqlash xizmati. Fayllaringizni yuklang, saqlang va istalgan qurilmadan ularga kirish imkoniga ega bo'ling.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "categories": ["productivity", "utilities", "business", "cloud"],
+    "lang": "uz",
+    "dir": "ltr",
+
+    "icons": [
+        {
+            "src": "icons/skybox-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/skybox-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/skybox-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/skybox-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- Landing Page -->
+    <url>
+        <loc>https://skyboxcloud.uz/</loc>
+        <lastmod>2025-11-23</lastmod>
+        <priority>1.0</priority>
+    </url>
+
+    <!-- All Lockers -->
+    <url>
+        <loc>https://skyboxcloud.uz/all-lockers</loc>
+        <lastmod>2025-11-23</lastmod>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Occupied Lockers -->
+    <url>
+        <loc>https://skyboxcloud.uz/occupied-lockers</loc>
+        <lastmod>2025-11-23</lastmod>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Premium Lockers -->
+    <url>
+        <loc>https://skyboxcloud.uz/premium-lockers</loc>
+        <lastmod>2025-11-23</lastmod>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Orders -->
+    <url>
+        <loc>https://skyboxcloud.uz/orders_page</loc>
+        <lastmod>2025-11-23</lastmod>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Help / FAQ -->
+    <url>
+        <loc>https://skyboxcloud.uz/help</loc>
+        <lastmod>2025-11-23</lastmod>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Support Messages / Chat -->
+    <url>
+        <loc>https://skyboxcloud.uz/support</loc>
+        <lastmod>2025-11-23</lastmod>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Dynamic Locker route -->
+    <!-- Agar hozirgi muhim locker ID’lari bo‘lsa, ularni alohida qo‘shing -->
+    <url>
+        <loc>https://skyboxcloud.uz/locker/</loc>
+        <lastmod>2025-11-23</lastmod>
+        <priority>0.6</priority>
+    </url>
+
+</urlset>

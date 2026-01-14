@@ -1,0 +1,291 @@
+{
+  "@@locale": "ru",
+  "appTitle": "SkyBox",
+  "homePage": "Главная",
+  "emptyLockers": "Свободные ячейки",
+  "myLockers": "Мои ячейки",
+  "premiumLockers": "Премиум",
+  "orders": "Заказы",
+  "help": "Помощь",
+  "support": "Поддержка",
+  "language": "Язык",
+  "uzbek": "Узбекский",
+  "russian": "Русский",
+  "english": "Английский",
+  "sendMessagePageTitle": "Отправить вопрос",
+  "lockerTitle": "Locker {lockerNumber}",
+  "headerTitle": "Отправьте нам вопрос",
+  "headerSubtitle": "Мы внимательно рассмотрим все ваши вопросы",
+  "anonymousToggleTitle": "Отправить анонимно",
+  "anonymousToggleSubtitle": "Ваша личность останется конфиденциальной",
+  "identifiedToggleTitle": "С информацией",
+  "identifiedToggleSubtitle": "Мы свяжемся с вами",
+  "nameFieldLabel": "Фамилия и имя",
+  "nameFieldHint": "Ваше полное имя",
+  "nameFieldError": "Фамилия и имя обязательны",
+  "emailFieldLabel": "Email",
+  "emailFieldHint": "example@gmail.com",
+  "emailFieldErrorRequired": "Email обязателен",
+  "emailFieldErrorInvalid": "Неверный формат email",
+  "phoneFieldLabel": "Телефон (необязательно)",
+  "phoneFieldHint": "+998 90 123-45-67",
+  "messageFieldLabel": "Ваше сообщение",
+  "messageFieldHint": "Напишите ваш вопрос здесь...",
+  "messageFieldErrorRequired": "Сообщение обязательно",
+  "messageFieldErrorMinLength": "Сообщение должно содержать не менее 10 символов",
+  "anonymousInfo": "Ваше сообщение будет отправлено анонимно. Ваша личность останется конфиденциальной.",
+  "identifiedInfo": "Ваши данные надежно хранятся. Мы вам ответим.",
+  "sendButton": "Отправить",
+  "successTitle": "Успешно!",
+  "successMessage": "Ваше сообщение отправлено. Мы скоро ответим!",
+  "okButton": "Хорошо",
+  "errorSnackbar": "Ошибка: {error}",
+  "premiumLockersPageTitle": "Премиум Локеры",
+  "searchHint": "Поиск премиум локера...",
+  "retryButton": "Попробовать снова",
+  "noPremiumLockers": "Премиум локеры не найдены",
+  "searchEmpty": "По запросу \"{query}\" ничего не найдено",
+  "showAllPremium": "Показать все премиум локеры",
+  "sortByNumber": "По номеру",
+  "sortByStatus": "По статусу",
+  "sortBySize": "По размеру",
+  "sortLabel": "Сортировка",
+  "ordersPageTitle": "Заказы",
+  "newOrder": "Новый заказ",
+  "newOrderShort": "Новый",
+  "noOrders": "Заказов пока нет",
+  "createFirstOrder": "Создайте свой первый заказ",
+  "region": "Регион",
+  "number": "Номер",
+  "participant": "Участник",
+  "offer": "Предложение",
+  "remainingTime": "Оставшееся время",
+  "status": "Статус",
+  "createOrder": "Новый заказ",
+  "plateNumber": "Номер (A000AA)",
+  "offerAmount": "Сумма предложения (сум)",
+  "offerHint": "Например: 600000",
+  "fullName": "Фамилия и имя",
+  "fullNameHint": "Введите ваше полное имя",
+  "phone": "Номер телефона",
+  "phoneHint": "+998 90 123-45-67",
+  "telegram": "Telegram username",
+  "telegramHint": "@username",
+  "checking": "Проверяется...",
+  "lockerReserved": "Этот ящик уже забронирован!",
+  "minPrice": "Минимальная цена: {price}",
+  "cancel": "Отмена",
+  "create": "Создать",
+  "lockerBusy": "Ящик занят",
+  "orderCreated": "Заказ успешно создан!",
+  "statusPending": "Ожидание",
+  "statusConfirmed": "Подтверждено",
+  "statusExpired": "Срок истек",
+  "statusRejected": "Отклонено",
+  "requiredField": "{field} обязателен",
+  "invalidAmount": "Неверная сумма",
+  "amountTooLow": "Сумма должна быть выше {minPrice}",
+  "invalidPhone": "Введите полный номер телефона",
+  "selectRegion": "Регион должен быть выбран",
+  "lockerPageTitle": "Ящик",
+  "noFiles": "Файлов пока нет",
+  "uploadFirstFile": "Загрузите свой первый файл",
+  "uploadFile": "Загрузить файл",
+  "uploading": "Загружается...",
+  "opening": "Открывается...",
+  "filesUploading": "Файлы загружаются...",
+  "filesUploaded": "{count} файлов загружено",
+  "error": "Ошибка: {error}",
+  "fileNotFound": "Путь к файлу не найден",
+  "noFilesInCategory": "В этой категории нет файлов",
+  "allFiles": "Все",
+  "images": "Изображения",
+  "documents": "Документы",
+  "videos": "Видео",
+  "presentations": "Презентации",
+  "others": "Другие",
+  "gridView": "Сетка",
+  "listView": "Список",
+  "uploadProgress": "{percent}%",
+  "fileCount": "{current}/{total}",
+  "storageUsed": "Память",
+  "upgradeStorage": "Увеличить память",
+  "chat": "Чат",
+  "statusAvailable": "Свободен",
+  "statusOccupied": "Занят",
+  "premiumBadge": "ПРЕМИУМ",
+  "lockerLabel": "ящик",
+  "buyButton": "Купить",
+  "enterButton": "Войти",
+  "currencySuffix": "сум",
+  "priceCompact": "{price}к",
+  "landingHeroBadge": "ПРЕМИУМ БЕЗОПАСНОСТЬ",
+  "@landingHeroBadge": {
+    "description": "Hero section badge text"
+  },
+  "landingHeroTitle": "Ваша Личная\nЦифровая Библиотека",
+  "@landingHeroTitle": {
+    "description": "Main hero title"
+  },
+  "landingHeroDescription": "SkyBox — система личного облачного хранилища. Без email, номера телефона или OTP подтверждений — доступ из любой точки мира с одним паролем. Ваши файлы защищены шифрованием уровня AES-256.",
+  "@landingHeroDescription": {
+    "description": "Hero section description"
+  },
+  "landingFeaturesTitle": "Что Мы Предлагаем?",
+  "@landingFeaturesTitle": {
+    "description": "Features section title"
+  },
+  "landingFeaturesSubtitle": "Безопасно храните ваши файлы с SkyBox и получайте к ним доступ отовсюду",
+  "@landingFeaturesSubtitle": {
+    "description": "Features section subtitle"
+  },
+  "landingFeature1Title": "Конфиденциальная Защита Паролем",
+  "@landingFeature1Title": {
+    "description": "Feature 1 title"
+  },
+  "landingFeature1Description": "Личный пароль для каждой ячейки. Доступ только вам и тем, кому вы доверяете.",
+  "@landingFeature1Description": {
+    "description": "Feature 1 description"
+  },
+  "landingFeature2Title": "Все Устройства",
+  "@landingFeature2Title": {
+    "description": "Feature 2 title"
+  },
+  "landingFeature2Description": "Доступ с телефона, компьютера, планшета - со всех устройств. Через браузер или приложение.",
+  "@landingFeature2Description": {
+    "description": "Feature 2 description"
+  },
+  "landingFeature3Title": "Безопасное Облачное Хранилище",
+  "@landingFeature3Title": {
+    "description": "Feature 3 title"
+  },
+  "landingFeature3Description": "Ваши файлы надежно хранятся на облачных серверах. Никогда не теряются и всегда доступны.",
+  "@landingFeature3Description": {
+    "description": "Feature 3 description"
+  },
+  "landingFeature4Title": "Мгновенный Доступ",
+  "@landingFeature4Title": {
+    "description": "Feature 4 title"
+  },
+  "landingFeature4Description": "Доступ за секунды с номером ячейки и паролем. Никаких сложных систем не нужно.",
+  "@landingFeature4Description": {
+    "description": "Feature 4 description"
+  },
+  "landingFeature5Title": "Различные Объемы Хранилища",
+  "@landingFeature5Title": {
+    "description": "Feature 5 title"
+  },
+  "landingFeature5Description": "Выбирайте от 2ГБ до 1ТБ объема хранилища. Настройте под свои потребности.",
+  "@landingFeature5Description": {
+    "description": "Feature 5 description"
+  },
+  "landingFeature6Title": "Премиум Номера",
+  "@landingFeature6Title": {
+    "description": "Feature 6 title"
+  },
+  "landingFeature6Description": "Специальные и запоминающиеся номера ячеек. Подарите их своим друзьям.",
+  "@landingFeature6Description": {
+    "description": "Feature 6 description"
+  },
+  "landingHowItWorksTitle": "Как Это Работает?",
+  "@landingHowItWorksTitle": {
+    "description": "How it works section title"
+  },
+  "landingHowItWorksSubtitle": "Начните использовать SkyBox за 4 простых шага",
+  "@landingHowItWorksSubtitle": {
+    "description": "How it works section subtitle"
+  },
+  "landingStep1Title": "Выберите Ячейку",
+  "@landingStep1Title": {
+    "description": "Step 1 title"
+  },
+  "landingStep1Description": "Выберите понравившийся номер из доступных свободных ячеек",
+  "@landingStep1Description": {
+    "description": "Step 1 description"
+  },
+  "landingStep2Title": "Зарегистрируйтесь",
+  "@landingStep2Title": {
+    "description": "Step 2 title"
+  },
+  "landingStep2Description": "Зарегистрируйтесь с именем, номером телефона и надежным паролем",
+  "@landingStep2Description": {
+    "description": "Step 2 description"
+  },
+  "landingStep3Title": "Загрузите Ваши Файлы",
+  "@landingStep3Title": {
+    "description": "Step 3 title"
+  },
+  "landingStep3Description": "Загрузите фотографии, документы и другие файлы в вашу ячейку",
+  "@landingStep3Description": {
+    "description": "Step 3 description"
+  },
+  "landingStep4Title": "Доступ Отовсюду",
+  "@landingStep4Title": {
+    "description": "Step 4 title"
+  },
+  "landingStep4Description": "Доступ с любого устройства с номером ячейки и паролем",
+  "@landingStep4Description": {
+    "description": "Step 4 description"
+  },
+  "landingCtaTitle": "Готовы Начать?",
+  "@landingCtaTitle": {
+    "description": "CTA section title"
+  },
+  "landingCtaDescription": "Получите свою ячейку прямо сейчас и начните безопасно хранить свои файлы",
+  "@landingCtaDescription": {
+    "description": "CTA section description"
+  },
+  "landingCtaButton": "Начать с SkyBox",
+  "@landingCtaButton": {
+    "description": "CTA button text"
+  },
+  "landingFooterTagline": "Система личных цифровых ячеек",
+  "@landingFooterTagline": {
+    "description": "Footer tagline"
+  },
+  "landingFooterCopyright": "© 2025 SkyBox. Все права защищены.",
+  "@landingFooterCopyright": {
+    "description": "Footer copyright text"
+  },
+  "landingIntegrationTelegramDesc": "Просматривайте медиафайлы из всех групповых и личных чатов",
+  "@landingIntegrationTelegramDesc": {
+    "description": "Telegram integration description"
+  },
+  "landingIntegrationInstagramDesc": "Храните посты, сторис и reels видео в одном месте",
+  "@landingIntegrationInstagramDesc": {
+    "description": "Instagram integration description"
+  },
+  "landingIntegrationGmailDesc": "Легко находите фотографии и файлы из ваших email приложений",
+  "@landingIntegrationGmailDesc": {
+    "description": "Gmail integration description"
+  },
+  "landingIntegrationICloudDesc": "Все ваши фотографии с устройств Apple",
+  "@landingIntegrationICloudDesc": {
+    "description": "iCloud integration description"
+  },
+  "landingIntegrationNotionDesc": "Синхронизируйте медиа и файлы со страниц Notion",
+  "@landingIntegrationNotionDesc": {
+    "description": "Notion integration description"
+  },
+  "landingIntegrationGoogleDriveDesc": "Синхронизируйте все файлы из Google Drive с SkyBox",
+  "@landingIntegrationGoogleDriveDesc": {
+    "description": "Google Drive integration description"
+  },
+  "landingIntegrationDropboxDesc": "Автоматически загружайте файлы из Dropbox в SkyBox",
+  "@landingIntegrationDropboxDesc": {
+    "description": "Dropbox integration description"
+  },
+  "landingIntegrationWhatsAppDesc": "Сохраняйте фото, видео и документы из чатов WhatsApp",
+  "@landingIntegrationWhatsAppDesc": {
+    "description": "WhatsApp integration description"
+  },
+  "landingIntegrationOneDriveDesc": "Управляйте файлами из Microsoft 365 и OneDrive",
+  "@landingIntegrationOneDriveDesc": {
+    "description": "OneDrive integration description"
+  },
+  "landingIntegrationSlackDesc": "Экспортируйте файлы и медиаконтент из каналов Slack",
+  "@landingIntegrationSlackDesc": {
+    "description": "Slack integration description"
+  }
+}
+

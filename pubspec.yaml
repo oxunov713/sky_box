@@ -1,5 +1,5 @@
 name: skybox
-description: "A new Flutter project."
+description: "SkyBox — password-protected personal cloud lockers (Flutter web + Supabase)."
 
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 

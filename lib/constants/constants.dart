@@ -16,22 +16,6 @@ class Constants {
     'Uy bekasi',
     'Boshqa',
   ];
-  // lib/config/api_config.dart
-
-  /// MUHIM: Bu faylni .gitignore ga qo'shing!
-  /// Bu API key ni public repoga yuklashdan saqlaydi
-
-
-  // Gemini AI API Key
-  // https://makersuite.google.com/app/apikey dan oling
-  static const String geminiApiKey = 'AIzaSyBKWeatVGQPPsF972zbfiv2fjuo_P8NC3k';
-
-  // Gemini API endpoints
-  static const String geminiBaseUrl =
-  'https://generativelanguage.googleapis.com/v1beta/models';
-
-  static const String geminiFlashModel = 'gemini-2.0-flash-exp';
- // static const String geminiProModel = 'gemini-pro-vision';
 
   // API sozlamalari
   static const int maxRetries = 3;

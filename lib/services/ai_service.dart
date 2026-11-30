@@ -3,6 +3,7 @@
 import 'dart:convert';
 import 'dart:typed_data';
 import 'package:http/http.dart' as http;
+import '../config/env.dart';
 import '../models/file_model.dart';
 
 typedef ProgressCallback = void Function(int current, int total, String status);
@@ -20,9 +21,15 @@ class AIResponse {
 }
 
 class AIService {
-  static const String _apiKey = 'YOUR_GEMINI_API_KEY';
   static const String _geminiUrl =
       'https://generativelanguage.googleapis.com/v1beta/models';
+
+  // key goes in a header, not the URL, so it doesn't end up in logs
+  static Uri get _generateUrl => Uri.parse('$_geminiUrl/${Env.geminiModel}:generateContent');
+  static Map<String, String> get _headers => {
+        'Content-Type': 'application/json',
+        'x-goog-api-key': Env.geminiApiKey,
+      };
 
   // Cache for scanned files (session-based)
   final Map<String, bool> _scanCache = {};
@@ -36,6 +43,12 @@ class AIService {
     ProgressCallback? onProgress,
     bool stopOnFirstMatch = false, // NEW: Stop early to save tokens
   }) async {
+    if (!Env.hasGemini) {
+      return AIResponse(
+        text: "AI yordamchi hozircha sozlanmagan. Administratorga murojaat qiling.",
+        foundFiles: [],
+      );
+    }
     try {
       print('🔍 Query: $query');
       print('📁 Files: ${files.length}');
@@ -176,9 +189,8 @@ Kalit: ${keywords.join(', ')}
 Faqat "HA" yoki "YO'Q" javob ber.''';
 
       final response = await http.post(
-        Uri.parse(
-            '$_geminiUrl/gemini-2.0-flash-exp:generateContent?key=$_apiKey'),
-        headers: {'Content-Type': 'application/json'},
+        _generateUrl,
+        headers: _headers,
         body: jsonEncode({
           'contents': [
             {
@@ -288,9 +300,8 @@ Only JSON, no extra text.''';
 
     try {
       final response = await http.post(
-        Uri.parse(
-            '$_geminiUrl/gemini-2.0-flash-exp:generateContent?key=$_apiKey'),
-        headers: {'Content-Type': 'application/json'},
+        _generateUrl,
+        headers: _headers,
         body: jsonEncode({
           'contents': [
             {
